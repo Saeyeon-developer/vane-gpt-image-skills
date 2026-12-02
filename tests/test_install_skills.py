@@ -52,6 +52,10 @@ class InstallationTests(unittest.TestCase):
             self.assertTrue((xhs / "styles/bold-color/STYLE.md").is_file())
             self.assertTrue((xhs / "styles/bold-color/references/layout-and-content.md").is_file())
             self.assertTrue((xhs / "styles/bold-color/assets/approved-color-reference.png").is_file())
+            covers = target / "versatile-cover-designer"
+            self.assertTrue((covers / "SKILL.md").is_file())
+            self.assertTrue((covers / "references/style-catalog.md").is_file())
+            self.assertEqual(len(list((covers / "assets/previews").glob("*.png"))), 11)
             self.assertFalse((target / "vane-portrait-gif-stickers/.git").exists())
             self.assertFalse((target / "vane-portrait-gif-stickers/skills").exists())
 
@@ -69,6 +73,7 @@ class InstallationTests(unittest.TestCase):
             self.assertFalse((target / "wechat-red-packet-cover").exists())
             self.assertFalse((target / "vane-pet-new-year-portrait").exists())
             self.assertFalse((target / "vane-xhs-design").exists())
+            self.assertFalse((target / "versatile-cover-designer").exists())
 
     def test_install_stickers_alone(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -130,6 +135,17 @@ class InstallationTests(unittest.TestCase):
             self.assertTrue((skill / "styles/minimal-product/assets/nine-page-layout.png").is_file())
             self.assertTrue((skill / "styles/bold-color/STYLE.md").is_file())
             self.assertTrue((skill / "styles/bold-color/assets/nine-page-layout.png").is_file())
+            self.assertFalse((target / "vane-cinematic-poster").exists())
+
+    def test_install_cover_designer_alone(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            target = Path(tmp) / "skills"
+            result = self.run_installer(target, "--skill", "versatile-cover-designer")
+            self.assertEqual(result.returncode, 0, result.stderr)
+            skill = target / "versatile-cover-designer"
+            self.assertTrue((skill / "agents/openai.yaml").is_file())
+            self.assertTrue((skill / "references/style-catalog.md").is_file())
+            self.assertEqual(len(list((skill / "assets/previews").glob("*.png"))), 11)
             self.assertFalse((target / "vane-cinematic-poster").exists())
 
 

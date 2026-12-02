@@ -6,7 +6,7 @@
 
 这里收集可以直接上手的 AI 生图 Skill。每个玩法都有自己的效果展示和使用说明，从角色表情包开始，以后也会逐步收录封面、配图和其他创意玩法。
 
-## 📚 6 个 Skill 一览
+## 📚 7 个 Skill 一览
 
 | Skill | 能做什么 | 入口 |
 | --- | --- | --- |
@@ -16,6 +16,7 @@
 | 🧧 [微信红包封面制作](#微信红包封面制作) | 设计自己的微信红包封面 | [查看效果与教程](docs/wechat-red-packet-cover.md) |
 | 🐾 [宠物新年写真](#宠物新年写真) | 为宠物制作一套新年写真 | [查看效果与教程](docs/vane-pet-new-year-portrait.md) |
 | 📕 [小红书图文设计](#小红书图文设计) | 选择风格，制作小红书封面和正文图 | [查看效果与教程](docs/vane-xhs-design.md) |
+| 🖼️ [百变封面设计师](#百变封面设计师) | 用照片制作不同风格的创意封面 | [查看效果与教程](docs/versatile-cover-designer.md) |
 
 ## 🚀 开始使用
 
@@ -100,6 +101,22 @@ python3 scripts/install_skills.py --all
 以上是书籍海报的创意展示，非官方改编或授权海报。
 
 👉 **[查看全部书籍示例与使用教程](docs/vane-book-cinema.md)**
+
+### 🖼️ 封面与社交媒体
+
+#### [百变封面设计师](docs/versatile-cover-designer.md)
+
+上传人物、风景、宠物或产品照片，选择喜欢的风格，把照片设计成创意封面。
+
+**99 种编号风格** · **11 张风格预览** · **支持多种照片主体**
+
+| **01 · 旅行照片** | **02 · 人物照片** |
+| :---: | :---: |
+| [![百变封面旅行照片场景示例](previews/versatile-cover-designer/example-01.png)](previews/versatile-cover-designer/example-01.png) | [![百变封面人物照片场景示例](previews/versatile-cover-designer/example-02.png)](previews/versatile-cover-designer/example-02.png) |
+| **03 · 宠物照片** | **04 · 产品展示** |
+| [![百变封面宠物照片场景示例](previews/versatile-cover-designer/example-03.png)](previews/versatile-cover-designer/example-03.png) | [![百变封面产品展示场景示例](previews/versatile-cover-designer/example-04.png)](previews/versatile-cover-designer/example-04.png) |
+
+👉 **[查看 99 种风格、更多示例与使用教程](docs/versatile-cover-designer.md)**
 
 ### 🧧 节日与生活创意
 

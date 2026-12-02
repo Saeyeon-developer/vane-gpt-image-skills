@@ -38,6 +38,11 @@ SKILLS = {
         "source": ROOT / "skills" / "vane-xhs-design",
         "items": ("SKILL.md", "styles"),
     },
+    "versatile-cover-designer": {
+        "description": "百变封面设计师",
+        "source": ROOT / "skills" / "versatile-cover-designer",
+        "items": ("SKILL.md", "agents", "references", "assets"),
+    },
 }
 
 
