@@ -1,3 +1,5 @@
+🌐 **简体中文** | [English](en/installation.md)
+
 # 🚀 统一安装入口
 
 [← 返回 Skill 合集首页](../README.md)
@@ -72,6 +74,8 @@ python3 scripts/install_skills.py --skill versatile-cover-designer
 ```
 
 默认安装到 `~/.codex/skills/`。安装器会复制每个 Skill 需要的指令和参考素材，不会自动安装 Pillow 或 FFmpeg 等依赖。
+
+安装器默认显示中文提示；需要英文提示时，在命令末尾加上 `--lang en`。语言选项不会安装重复的 Skill。
 
 **已有同名 Skill 时，安装器会停止，不会覆盖原文件。** 如果只想新增另一个 Skill，请使用对应的单独安装命令；如果需要替换已有版本，请先备份并移走原目录，再运行安装命令。`--all` 会在开始复制前检查全部目标，任意一个已存在时不会安装其他 Skill。
 

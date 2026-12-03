@@ -1,11 +1,16 @@
 ---
 name: vane-pet-new-year-portrait
-description: 当用户想用宠物照片制作春节、新年或生肖主题写真时，依据正面照及可选多角度参考图逐张生成一套独立写真；支持九宫格预览和按已选预览逐张生成。
+description: 当用户想用宠物照片制作春节、新年或生肖主题写真时，依据正面照及可选多角度参考图逐张生成一套独立写真；支持九宫格预览和按已选预览逐张生成。 Create Lunar New Year, zodiac, or festive pet portraits from reference photos.
 ---
 
 # 宠物新年写真
 
 把同一只宠物的参考照片变成一套风格统一、画面有变化的新年写真。默认交付九张分别生成、分别保存的独立写真。若用户希望先看风格、讨论设计或明确要求预览，可先生成白底、整体竖版 3:4 的 3×3 九宫格供选片；预览不是独立成片。用户选定整组或指定画面时，结合宠物原始参考图，逐张生成对应的独立写真。
+
+
+## Language / 语言
+
+Follow the user's explicitly requested language for conversation and generated text; otherwise use the conversation language. Preserve exact user-provided wording, titles, names and brands unless asked to translate them. Respect a request for no text. Translate examples and menus as needed without changing the chosen style, workflow or platform requirements. Reference materials may be in Chinese; explain relevant choices in the user's language. Check generated image text rather than promising accuracy.
 
 ## 输入与默认值
 

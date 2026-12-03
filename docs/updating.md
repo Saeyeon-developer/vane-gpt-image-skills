@@ -1,3 +1,5 @@
+🌐 **简体中文** | [English](en/updating.md)
+
 # 🔄 更新 Vane 生图 Skill 合集
 
 [← 返回 Skill 合集首页](../README.md) · [首次安装教程](installation.md)
@@ -34,6 +36,8 @@ python3 scripts/update_skills.py
 ```
 
 脚本会先用 Git 获取最新合集，再用最新的脚本和 Skill 列表继续同步。需要 Git、Python 3 和网络；若合集文件夹有未提交或未跟踪的改动，脚本会停止，请先备份并处理这些改动。
+
+脚本默认显示中文提示；需要英文提示时，可运行 `python3 scripts/update_skills.py --lang en`。安装到 Codex 的仍是同一套 Skill。
 
 ## 更新时会发生什么？
 

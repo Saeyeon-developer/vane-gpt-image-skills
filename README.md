@@ -1,6 +1,10 @@
+🌐 **简体中文** | [English](README.en.md)
+
 # 🎨 Vane GPT Image Skills
 
 **GPT Image 2.6 好玩又能用的开源玩法合集，持续更新**
+
+An open-source collection of fun and practical AI image skills.
 
 𝕏 [关注我的 X 主页 · @VaneAILab](https://x.com/VaneAILab)
 

@@ -1,3 +1,5 @@
+🌐 **简体中文** | [English](en/versatile-cover-designer.md)
+
 # 🖼️ 百变封面设计师
 
 [← 返回 Skill 合集首页](../README.md)

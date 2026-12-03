@@ -1,3 +1,5 @@
+🌐 **简体中文** | [English](en/wechat-red-packet-cover.md)
+
 # 🧧 微信红包封面制作
 
 [← 返回 Skill 合集首页](../README.md)

@@ -1,9 +1,14 @@
 ---
 name: wechat-red-packet-cover
-description: 制作微信静态红包封面：根据文字或参考图逐张生成封面，确认原图后制作红包模拟预览，再导出上传图片。适用于微信红包封面设计、修改与效果预览。
+description: 制作微信静态红包封面：根据文字或参考图逐张生成封面，确认原图后制作红包模拟预览，再导出上传图片。适用于微信红包封面设计、修改与效果预览。 Design, preview, and export a static WeChat red packet cover.
 ---
 
 # 微信红包封面制作
+
+
+## Language / 语言
+
+Follow the user's explicitly requested language for conversation and generated text; otherwise use the conversation language. Preserve exact user-provided wording, titles, names and brands unless asked to translate them. Respect a request for no text. Translate examples and menus as needed without changing the chosen style, workflow or platform requirements. Reference materials may be in Chinese; explain relevant choices in the user's language. Check generated image text rather than promising accuracy.
 
 ## 工作方式
 

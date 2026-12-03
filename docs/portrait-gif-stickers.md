@@ -1,3 +1,5 @@
+🌐 **简体中文** | [English](en/portrait-gif-stickers.md)
+
 # 🎭 照片转动态表情包
 
 [← 返回 Skill 合集首页](../README.md)

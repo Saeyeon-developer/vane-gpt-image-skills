@@ -88,6 +88,20 @@ class UpdateTests(unittest.TestCase):
         backups = list((destination.parent / "vane-gpt-image-skills-backups").glob("*/alpha/SKILL.md"))
         self.assertEqual(backups[0].read_text(), "custom skill")
 
+    def test_english_update_skips_unverified_and_adopt_backs_up(self):
+        destination = self.root / "home" / "skills"
+        (destination / "alpha").mkdir(parents=True)
+        (destination / "alpha/SKILL.md").write_text("custom skill", encoding="utf-8")
+        cmd = [sys.executable, str(self.repo / "scripts/update_skills.py"), "--local", "--lang", "en", "--destination", str(destination)]
+        result = run(*cmd)
+        self.assertIn("source could not be verified", result.stdout)
+        self.assertEqual((destination / "alpha/SKILL.md").read_text(), "custom skill")
+        result = run(*cmd, "--adopt", "alpha")
+        self.assertIn("backup:", result.stdout)
+        self.assertEqual((destination / "alpha/SKILL.md").read_text(), "alpha version one\n")
+        backups = list((destination.parent / "vane-gpt-image-skills-backups").glob("*/alpha/SKILL.md"))
+        self.assertEqual(backups[0].read_text(), "custom skill")
+
     def test_new_style_updates_existing_skill_and_keeps_backup(self):
         destination = self.root / "home" / "skills"
         cmd = [sys.executable, str(self.repo / "scripts/update_skills.py"), "--local", "--destination", str(destination)]

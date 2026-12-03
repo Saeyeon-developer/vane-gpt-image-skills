@@ -1,3 +1,5 @@
+🌐 **简体中文** | [English](en/vane-xhs-design.md)
+
 # 📕 Vane 小红书图文设计
 
 [← 返回 Skill 合集首页](../README.md)

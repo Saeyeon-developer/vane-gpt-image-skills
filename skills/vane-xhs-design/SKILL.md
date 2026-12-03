@@ -1,11 +1,16 @@
 ---
 name: vane-xhs-design
-description: 根据用户文字、图片或主题制作小红书图文封面和正文配图，并按用户选择调用已收录的视觉风格；目前包含手帐拼贴风、极简产品风和撞色大字风。适用于规划、生成和修改小红书图文，不负责发布。
+description: 根据用户文字、图片或主题制作小红书图文封面和正文配图，并按用户选择调用已收录的视觉风格；目前包含手帐拼贴风、极简产品风和撞色大字风。适用于规划、生成和修改小红书图文，不负责发布。 Design Xiaohongshu / REDnote cover and post images in scrapbook, minimalist product, or bold color styles; does not publish.
 ---
 
 # Vane 小红书图文设计
 
 根据用户提供的内容制作小红书图文，保留用户指定的素材、页数、比例和交付方式；不虚构个人经历、产品效果、地点或其他事实。实际生成图片时使用可用的图像生成或编辑工具，不把文字方案或预览冒充成图。
+
+
+## Language / 语言
+
+Follow the user's explicitly requested language for conversation and generated text; otherwise use the conversation language. Preserve exact user-provided wording, titles, names and brands unless asked to translate them. Respect a request for no text. Translate examples and menus as needed without changing the chosen style, workflow or platform requirements. Reference materials may be in Chinese; explain relevant choices in the user's language. Check generated image text rather than promising accuracy.
 
 ## 风格选择
 

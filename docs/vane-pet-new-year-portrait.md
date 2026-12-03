@@ -1,3 +1,5 @@
+🌐 **简体中文** | [English](en/vane-pet-new-year-portrait.md)
+
 # 🐾 宠物新年写真
 
 [← 返回 Skill 合集首页](../README.md)

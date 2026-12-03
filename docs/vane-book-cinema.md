@@ -1,3 +1,5 @@
+🌐 **简体中文** | [English](en/vane-book-cinema.md)
+
 # 📚 书页里的电影
 
 [← 返回 Skill 合集首页](../README.md)

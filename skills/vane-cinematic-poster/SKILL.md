@@ -1,11 +1,16 @@
 ---
 name: vane-cinematic-poster
-description: 设计电影、短片和虚构影片海报，提供 36 种可选择的构图与文字排版，可依据影片内容、素材和参考图推荐版式、编写生图提示词或生成海报。适用于电影海报、影片主视觉、电影节海报及其改版；不用于普通社媒封面或与电影无关的宣传图。
+description: 设计电影、短片和虚构影片海报，提供 36 种可选择的构图与文字排版，可依据影片内容、素材和参考图推荐版式、编写生图提示词或生成海报。适用于电影海报、影片主视觉、电影节海报及其改版；不用于普通社媒封面或与电影无关的宣传图。 Design cinematic posters using 36 composition layouts, in Chinese, English, or another requested language.
 ---
 
 # 电影级海报设计
 
 把影片的情绪和叙事转化为可执行的海报构图。版式是主体、片名和信息的位置关系，不是简单更换颜色或画风。根据用户任务交付版式建议、设计方案、生图提示词、实际图片或对已有海报的修改。
+
+
+## Language / 语言
+
+Follow the user's explicitly requested language for conversation and generated text; otherwise use the conversation language. Preserve exact user-provided wording, titles, names and brands unless asked to translate them. Respect a request for no text. Translate examples and menus as needed without changing the chosen style, workflow or platform requirements. Reference materials may be in Chinese; explain relevant choices in the user's language. Check generated image text rather than promising accuracy.
 
 ## 工作方式
 

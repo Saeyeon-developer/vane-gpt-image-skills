@@ -1,11 +1,16 @@
 ---
 name: vane-book-cinema
-description: 将指定书籍的主题、情节、人物或意象转化为电影感海报；适用于为小说、纪实作品或非虚构书籍制作单张或系列海报、视觉方案和生图提示词。以书籍内容为依据，与为原创影片或其他非书籍主题设计海报的任务区分。
+description: 将指定书籍的主题、情节、人物或意象转化为电影感海报；适用于为小说、纪实作品或非虚构书籍制作单张或系列海报、视觉方案和生图提示词。以书籍内容为依据，与为原创影片或其他非书籍主题设计海报的任务区分。 Turn a book, passage, or story into a cinematic poster or visual concept.
 ---
 
 # 书页里的电影
 
 从一本书出发，找到有文本依据、值得呈现的场景或观点，制作原创电影感海报。忠实理解书，不等于所有画面都必须是原文中描写过的镜头：明确区分原书事实、对主题的解读、视觉隐喻和为构图补充的创作。
+
+
+## Language / 语言
+
+Follow the user's explicitly requested language for conversation and generated text; otherwise use the conversation language. Preserve exact user-provided wording, titles, names and brands unless asked to translate them. Respect a request for no text. Translate examples and menus as needed without changing the chosen style, workflow or platform requirements. Reference materials may be in Chinese; explain relevant choices in the user's language. Check generated image text rather than promising accuracy.
 
 ## 理解书籍
 

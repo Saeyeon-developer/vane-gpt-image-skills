@@ -1,3 +1,5 @@
+🌐 **简体中文** | [English](en/vane-cinematic-poster.md)
+
 # 🎬 电影级海报设计
 
 [← 返回 Skill 合集首页](../README.md)

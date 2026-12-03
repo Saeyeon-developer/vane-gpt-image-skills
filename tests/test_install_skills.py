@@ -16,6 +16,19 @@ class InstallationTests(unittest.TestCase):
             text=True,
         )
 
+    def test_english_install_and_conflict_are_safe(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            target = Path(tmp) / "skills"
+            result = self.run_installer(target, "--skill", "vane-book-cinema", "--lang", "en")
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertIn("Installed", result.stdout)
+            original = (target / "vane-book-cinema/SKILL.md").read_bytes()
+            conflict = self.run_installer(target, "--all", "--lang", "en")
+            self.assertNotEqual(conflict.returncode, 0)
+            self.assertIn("Already exists", conflict.stderr)
+            self.assertEqual((target / "vane-book-cinema/SKILL.md").read_bytes(), original)
+            self.assertFalse((target / "vane-cinematic-poster").exists())
+
     def test_install_all_and_required_assets(self):
         with tempfile.TemporaryDirectory() as tmp:
             target = Path(tmp) / "skills"

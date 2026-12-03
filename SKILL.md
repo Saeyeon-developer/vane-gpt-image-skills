@@ -1,11 +1,16 @@
 ---
 name: vane-portrait-gif-stickers
-description: Turn an authorized photo or existing character into a consistent character and genuinely animated GIF sticker packs in selectable styles, from Q版、真人实拍、像素到水墨. Use for 照片或现有角色制作动态表情包、个人专属表情包、韦恩表情包 and sticker-pack previews.
+description: Turn an authorized photo or existing character into a consistent character and genuinely animated GIF sticker packs in selectable styles, from Q版、真人实拍、像素到水墨. Use for 照片或现有角色制作动态表情包、个人专属表情包、韦恩表情包 and sticker-pack previews. Create animated GIF stickers from an authorized photo or existing character, with selectable styles and themes.
 ---
 
 # 照片或角色变多画风动态表情包
 
-用用户提供或授权的照片或现成角色，按选定画风制作可辨认的角色，再按聊天场景制作不同表情、动作和循环 GIF。一个系列默认 16 张、中文短句；用户可指定数量、语言、人物或角色名、画风和输出规格。保持脸部、发型、服装或角色造型等识别点，不把所有角色画成统一模板。
+用用户提供或授权的照片或现成角色，按选定画风制作可辨认的角色，再按聊天场景制作不同表情、动作和循环 GIF。一个系列默认 16 张，短句语言遵循用户指定或对话语言；用户可指定数量、语言、人物或角色名、画风和输出规格。保持脸部、发型、服装或角色造型等识别点，不把所有角色画成统一模板。
+
+
+## Language / 语言
+
+Follow the user's explicitly requested language for conversation and generated text; otherwise use the conversation language. Preserve exact user-provided wording, titles, names and brands unless asked to translate them. Respect a request for no text. Translate examples and menus as needed without changing the chosen style, workflow or platform requirements. Reference materials may be in Chinese; explain relevant choices in the user's language. Check generated image text rather than promising accuracy.
 
 ## 角色参考
 

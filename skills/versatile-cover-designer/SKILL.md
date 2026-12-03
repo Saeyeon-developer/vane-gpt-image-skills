@@ -1,11 +1,16 @@
 ---
 name: versatile-cover-designer
-description: 将用户提供的人物、风景、宠物、建筑、物品等照片设计成杂志、画册、专辑或其他创意封面；提供 99 种带编号的现成视觉风格预览。用户希望照片变封面、按编号选择封面风格、查看风格目录或修改已有封面时使用。
+description: 将用户提供的人物、风景、宠物、建筑、物品等照片设计成杂志、画册、专辑或其他创意封面；提供 99 种带编号的现成视觉风格预览。用户希望照片变封面、按编号选择封面风格、查看风格目录或修改已有封面时使用。 Turn a user photo into a creative cover using a catalog of 99 numbered visual styles.
 ---
 
 # 百变封面设计师
 
 把用户的照片设计成有辨识度的封面。11 张已确认的 3:4 九宫格预览和 99 种风格是固定参考，风格编号、图像对应关系不得重排。用户在预览中看到的是示例主体；设计时以用户的照片为准。
+
+
+## Language / 语言
+
+Follow the user's explicitly requested language for conversation and generated text; otherwise use the conversation language. Preserve exact user-provided wording, titles, names and brands unless asked to translate them. Respect a request for no text. Translate examples and menus as needed without changing the chosen style, workflow or platform requirements. Reference materials may be in Chinese; explain relevant choices in the user's language. Check generated image text rather than promising accuracy.
 
 ## 入口与素材
 
