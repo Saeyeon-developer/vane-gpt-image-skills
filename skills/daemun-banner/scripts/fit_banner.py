@@ -78,16 +78,34 @@ def main():
     ap.add_argument("--master", action="store_true", help="Also save a 2x version (OUT-2x.ext) if the source allows")
     ap.add_argument("--sharpen", action="store_true", help="Light unsharp mask after downscaling")
     ap.add_argument("--letterbox", action="store_true", help="Detect flat top/bottom margins and crop within the content band")
+    ap.add_argument("--band", help="TOP:BOTTOM rows of the banner strip, when content spills into the margins and --letterbox misdetects")
+    ap.add_argument("--extend", action="store_true", help="If the band is shorter than the target ratio, repeat its top/bottom edge rows instead of trimming the sides (flat backgrounds only)")
     ap.add_argument("--preview-crop", type=Path, help="Write the source with the crop box drawn, then exit")
     args = ap.parse_args()
 
     tw, th = parse_size(args.size)
     src = Image.open(args.input)
     src = src.convert("RGBA") if src.mode in ("RGBA", "LA", "P") else src.convert("RGB")
-    if args.letterbox:
-        top, bottom = letterbox_rows(src)
+    if args.letterbox or args.band:
+        if args.band:
+            top, bottom = (int(v) for v in args.band.split(":"))
+        else:
+            top, bottom = letterbox_rows(src)
         print(f"letterbox band: y={top}..{bottom} ({src.width}x{bottom - top}, ratio {src.width / (bottom - top):.2f})")
         band = src.crop((0, top, src.width, bottom))
+        need = round(band.width * th / tw)
+        if args.extend and need > band.height:
+            # Band is too short for the target ratio: grow it by repeating its edge rows
+            # (only for flat backgrounds) instead of trimming the sides.
+            add = need - band.height
+            up, down = add // 2, add - add // 2
+            grown = Image.new(band.mode, (band.width, need))
+            grown.paste(band, (0, up))
+            grown.paste(band.crop((0, 0, band.width, 1)).resize((band.width, up)) if up else band.crop((0, 0, band.width, 0)), (0, 0))
+            if down:
+                grown.paste(band.crop((0, band.height - 1, band.width, band.height)).resize((band.width, down)), (0, up + band.height))
+            print(f"extended band by {up}px top, {down}px bottom (edge rows repeated)")
+            src, top, band = grown, 0, grown
         bx = crop_box(band.width, band.height, tw, th, args.focus_x, args.focus_y)
         box = (bx[0], bx[1] + top, bx[2], bx[3] + top)
     else:

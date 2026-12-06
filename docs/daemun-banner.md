@@ -2,9 +2,10 @@
 
 커뮤니티 채널 대문(헤더·배너)을 만드는 **Claude Code용** 스킬입니다. 이 포크에서 추가했고, 원본 Vane 스킬들과 달리 Codex가 아니라 Claude Code에서 실행합니다.
 
-| 1280×533 (wide) | 600×400 (std) |
-| :---: | :---: |
-| ![와이드 예시](../previews/daemun-banner/example-wide-1280x533.png) | ![3:2 예시](../previews/daemun-banner/example-std-600x400.png) |
+| | 1280×533 (wide) | 600×400 (std) |
+| :---: | :---: | :---: |
+| **기본** | ![와이드 예시](../previews/daemun-banner/example-wide-1280x533.png) | ![3:2 예시](../previews/daemun-banner/example-std-600x400.png) |
+| **치비애니 화풍** | ![치비 와이드 예시](../previews/daemun-banner/example-chibi-wide-1280x533.png) | ![치비 3:2 예시](../previews/daemun-banner/example-chibi-std-600x400.png) |
 
 ## 작동 방식
 
@@ -34,4 +35,7 @@ New-Item -ItemType Junction -Path "$env:USERPROFILE\.claude\skills\daemun-banner
 
 > 대문 만들어줘. 타이틀 "○○ 컨테스트 개최!", 서브 "…", 채널명 "…", 1280×533. 캐릭터 참고 이미지는 이 파일들.
 
-생성은 1장에 약 1분 30초, 수정은 약 1분 걸립니다. 사용량은 로그인한 ChatGPT 계정의 Codex 한도에서 차감됩니다. 예시 이미지는 스킬을 테스트할 때 만든 오리지널 캐릭터입니다.
+생성은 1장에 약 1분 30초, 수정은 약 1분 걸립니다. 사용량은 로그인한 ChatGPT 계정의 Codex 한도에서 차감됩니다. 위 예시는 모두 캐릭터 "아스테리아"(비상업 2차 창작 허용)의 픽업 대문이고, 스타일 레퍼런스 없이 스킬 규칙만으로 만들었습니다.
+
+- **기본**: 아키타입 E 좌우 분할에 C의 대사 띠를 보조로 섞었습니다. 별자리 선화 콘셉트에 와인·로즈·아이스 블루 팔레트입니다.
+- **치비애니 화풍**: [녹용화풍](https://github.com/Saeyeon-developer/nokryong-image-styles) `치비애니` 원문을 최우선 화풍 블록으로 넘겼습니다. 먼저 치비 캐릭터 시트를 만들어 비율(약 2.35등신)을 검수하고, 그 시트를 레퍼런스로 아키타입 D 거대 타이틀에 말풍선을 섞어 만들었습니다. 화풍 규칙에 따라 레터링과 배경도 평면색, 굵은 외곽선, 그림자 한 단계로 처리했습니다. 외부 화풍 스킬과 함께 쓰는 법은 SKILL.md "1-1"에 있습니다.
