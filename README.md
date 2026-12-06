@@ -8,6 +8,8 @@ An open-source collection of fun and practical AI image skills.
 
 𝕏 [关注我的 X 主页 · @VaneAILab](https://x.com/VaneAILab)
 
+> **이 포크에 추가된 스킬:** [대문 이미지 디자이너 `daemun-banner`](docs/daemun-banner.md) — Claude Code에서 Claude가 설계하고 Codex 경유 GPT Image가 그리는 커뮤니티 채널 대문(헤더 배너) 스킬. 원본: [VaneAi888/vane-gpt-image-skills](https://github.com/VaneAi888/vane-gpt-image-skills)
+
 这里收集可以直接上手的 AI 生图 Skill。每个玩法都有自己的效果展示和使用说明，从角色表情包开始，以后也会逐步收录封面、配图和其他创意玩法。
 
 ## 📚 7 个 Skill 一览
